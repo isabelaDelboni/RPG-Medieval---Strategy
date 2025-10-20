@@ -5,9 +5,9 @@ import java.util.*;
 
 public class Main {
     public static void main(String[] args) {
-        Personagem guerreiro = new Guerreiro("Isa_Guerreira");
-        Personagem mago = new Mago("Isa_Maga");
-        Personagem paladino = new Paladino("Isa_Paladina");
+        Personagem guerreiro = new Guerreiro("Guerreira");
+        Personagem mago = new Mago("Maga");
+        Personagem paladino = new Paladino("Paladina");
 
         Personagem goblin = new Guerreiro("Goblin Guerreiro");
         Personagem xama = new Mago("Xamã Goblin");

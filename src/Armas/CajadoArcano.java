@@ -6,7 +6,6 @@ import Batalha.Narrador;
 import Efeitos.Queimadura;
 import java.util.List;
 
-// Cajado Arcano: bola de fogo com queimadura
 public class CajadoArcano extends ArmaBase {
     public CajadoArcano() {
         super("Cajado Arcano", 8, 25);

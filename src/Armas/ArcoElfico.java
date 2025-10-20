@@ -5,7 +5,6 @@ import Batalha.Batalha;
 import Batalha.Narrador;
 import java.util.List;
 
-// Arco Élfico: ataque em área
 public class ArcoElfico extends ArmaBase {
     public ArcoElfico() {
         super("Arco Élfico", 12, 15);

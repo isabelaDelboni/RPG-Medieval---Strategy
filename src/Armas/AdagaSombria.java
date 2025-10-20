@@ -6,7 +6,6 @@ import Batalha.Narrador;
 import java.util.List;
 import java.util.concurrent.ThreadLocalRandom;
 
-// Adaga Sombria: ataque furtivo
 public class AdagaSombria extends ArmaBase {
     public AdagaSombria() {
         super("Adaga Sombria", 10, 10);

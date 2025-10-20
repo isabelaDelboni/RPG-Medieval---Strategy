@@ -2,7 +2,6 @@ package Armas;
 
 import java.util.Random;
 
-// Fábrica simples pra gerar armas aleatórias ou específicas
 public class ArmaFactory {
     private static final Random rng = new Random();
 

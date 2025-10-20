@@ -6,7 +6,6 @@ import Batalha.Narrador;
 import Efeitos.Queimadura;
 import java.util.List;
 
-// Martelo Sagrado: híbrido força/inteligência
 public class MarteloSagrado extends ArmaBase {
     public MarteloSagrado() {
         super("Martelo Sagrado", 14, 20);
